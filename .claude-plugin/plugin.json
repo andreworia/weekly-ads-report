@@ -1,17 +1,17 @@
 {
   "name": "weekly-ads-report",
-  "displayName": "Weekly Ads Report",
+  "displayName": "Weekly Ads Report (works with Ryze AI)",
   "version": "1.0.5",
   "description": "Compares last week's ads with the week before and drafts a short update for a client or manager. Made by Andrei P. Works from CSV exports, or from live data through a remote server that you sign in to. Both skills only read data. The server also has tools that change ads and budgets, publish, delete and schedule reports; the README says who runs it and what it can do.",
   "author": {
     "name": "Andrei P.",
     "url": "https://github.com/andreworia"
   },
-  "homepage": "https://github.com/andreworia/ryze-weekly-ads-report",
-  "repository": "https://github.com/andreworia/ryze-weekly-ads-report",
-  "privacyPolicyUrl": "https://github.com/andreworia/ryze-weekly-ads-report#privacy",
-  "supportUrl": "https://github.com/andreworia/ryze-weekly-ads-report/issues",
-  "documentationUrl": "https://github.com/andreworia/ryze-weekly-ads-report#readme",
+  "homepage": "https://github.com/andreworia/weekly-ads-report",
+  "repository": "https://github.com/andreworia/weekly-ads-report",
+  "privacyPolicyUrl": "https://github.com/andreworia/weekly-ads-report#privacy",
+  "supportUrl": "https://github.com/andreworia/weekly-ads-report/issues",
+  "documentationUrl": "https://github.com/andreworia/weekly-ads-report#readme",
   "license": "MIT",
   "keywords": ["weekly-report", "ads-reporting", "google-ads", "meta-ads", "paid-media", "ppc", "client-reporting"],
   "skills": "./skills",
