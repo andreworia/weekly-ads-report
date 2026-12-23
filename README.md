@@ -61,7 +61,7 @@ The plugin itself has no scripts, no hooks and no tracking, and it stores nothin
 
 ## Support
 
-Questions about this plugin: https://github.com/andreworia/ryze-weekly-ads-report/issues
+Questions about this plugin: https://github.com/andreworia/weekly-ads-report/issues
 
 ## License
 
